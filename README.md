@@ -8,6 +8,12 @@ This project explores customer behaviour in an Iranian telecommunications datase
 
 The project combines exploratory data analysis, data preparation, predictive modelling and business interpretation to translate customer data into actionable insights.
 
+## Live Application
+
+Try the deployed customer churn prediction application:
+
+[Launch Iranian Telecom Churn Prediction App](https://iranian-telecom-churn-prediction-yp7tuwogglswx5wbelppdv.streamlit.app/)
+
 ## Business Problem
 
 The business needs to better understand why customers leave and identify customers who may be at risk of churning.
